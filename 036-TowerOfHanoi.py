@@ -1,3 +1,4 @@
+#Topic: Recursive Function
 n = int(input())
 counter = 1
 
